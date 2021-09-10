@@ -1,5 +1,8 @@
-# Welcome to the tanzu-toolkit-for-visual-studio wiki!
-> Last updated: September 10th, 2021
+<img src="https://dtb5pzswcit1e.cloudfront.net/assets/images/product_logos/icon_elastic-runtime_1586547456.png" alt="VMware Tanzu logo" height="100" align="left"/>
+
+# Tanzu Toolkit for Visual Studio
+
+<br/>
 
 #### Table of Contents
 
