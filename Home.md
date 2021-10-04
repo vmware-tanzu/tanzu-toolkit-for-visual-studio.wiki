@@ -36,11 +36,8 @@ _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.co
 - To uninstall this extension from Visual Studio, visit the Visual Studio Extension Manager found under the `Extensions` menu.
 
 ## API Version Support
-- _Tanzu Toolkit for Visual Studio_ currently supports both v.2 (≥ 2.128.0) and v.3 (≥ 3.63.0) of the Cloud Controller API. 
-- To maximize the range of supported CC API versions, 2 copies of the CF CLI are bundled with this extension: CF CLI v6 & CF CLI v7:
-  - If Tanzu Application Service is running CC API version 2 ... 
-    - ... above 2.150.0, this extension uses CF CLI v7.
-    - ... between 2.128.0 - 2.150.0, this VS extension uses CF CLI v6.
+- Our extension supports Cloud Controller API version 3.63.0 and greater. 
+- To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension: CF CLI v6 & CF CLI v7:
   - If Tanzu Application Service is running CC API version 3 ... 
     - ... above 3.85.0, this extension uses CF CLI v7.
     - ... between 3.63.0 - 3.85.0, this VS extension uses CF CLI v6.
