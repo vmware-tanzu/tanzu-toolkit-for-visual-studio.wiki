@@ -1,1 +1,1 @@
-* Thanks to [VsixCommunity/Community.VisualStudio.Toolkit](hhttps://github.com/VsixCommunity/Community.VisualStudio.Toolkit) contributors for inspiring this extension's ThemeService.cs
+* Thanks to [VsixCommunity/Community.VisualStudio.Toolkit](https://github.com/VsixCommunity/Community.VisualStudio.Toolkit) contributors for inspiring this extension's ThemeService.cs
