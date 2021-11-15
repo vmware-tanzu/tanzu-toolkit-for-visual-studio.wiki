@@ -12,6 +12,8 @@ Users of this extension are able to:
 * **Stop, start, and delete apps** from the "Tanzu Application Service Explorer" tool window.
 * **Access recent app logs** by right-clicking on any app in the "Tanzu Application Service Explorer" tool window.
 
+## How Does It Work?
+
 _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli) to administer apps within Tanzu Application Service. The CF CLI comes bundled with this extension but will maintain a separate configuration environment so as not to interfere with any existing installations of the CF CLI that may exist. CF CLI operations may not work for especially outdated versions of TAS; for more information, see [this note on Cloud Controller API version support](#api-version-support).
 
 ## Disclaimer
@@ -27,7 +29,7 @@ _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.co
 - To uninstall this extension from Visual Studio, visit the Visual Studio Extension Manager found under the `Extensions` menu.
 
 ## API Version Support
-- Our extension supports Cloud Controller API version 3.63.0 and greater. 
+- As of November 2021, this extension supports Cloud Controller API version 3.63.0 and greater. 
 - To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension: CF CLI v6 & CF CLI v7. If Tanzu Application Service is running CC API version 3 ... 
   - ... above 3.85.0, this extension uses CF CLI v7.
   - ... between 3.63.0 - 3.85.0, this VS extension uses CF CLI v6.
