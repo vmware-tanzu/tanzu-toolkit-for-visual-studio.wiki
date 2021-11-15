@@ -1,1 +1,1 @@
-TODO
+This window doesn't do very much at the moment! You'll see this window appear & display some text after pushing an app or requesting app logs, e.g.
