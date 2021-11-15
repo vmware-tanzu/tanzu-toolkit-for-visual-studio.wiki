@@ -16,4 +16,13 @@ While providing an app manifest is not a requirement, 3 values must be filled ou
 2. Target organization in TAS
 3. Target space in TAS
 
-## What's happening behind the scene?
+If you'd like to make ad hoc adjustments to specific values before deploying your app, clicking "More Options" will display more fields that allow for customization of:
+* Path (which directory to push)
+* Buildpacks
+* Stack
+* Start command
+
+Changing values under "More Options" will not make permanent adjustments to any given manifest file; these changed values will be used for the next app deployment & forgotten about afterward. If you'd instead like to save any changes made to values under "More Options", clicking "Save As Manifest File..." will allow you to either create a new manifest yaml file or overwrite an old one with the updated values.
+
+## What's happening behind the scenes?
+All values specified in this window are compiled into a _temporary_ manifest file which is passed to the CF CLI as it executes a `cf push` command for your app. This temporary manifest is saved to the installation directory of this VS extension (`c:\users\<user>\appdata\local\microsoft\visualstudio\<vs-instance>\extensions\vmware\tanzu toolkit for visual studio\<vsix-version>` by default) and deleted after the `cf push` command is executed.
