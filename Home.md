@@ -4,15 +4,6 @@
 
 <br/>
 
-#### Table of Contents
-
-- [Introduction](#introduction)
-- [Disclaimer](#disclaimer)
-- [Install](#install)
-- [Api Version Support](#api-version-support)
-
-## Introduction
-
 _Tanzu Toolkit for Visual Studio_ is an extension for Visual Studio 2019 that allows users of Tanzu Application Service ("TAS") to manage apps directly from within the IDE.
 
 Users of this extension are able to:
