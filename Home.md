@@ -7,7 +7,7 @@
 _Tanzu Toolkit for Visual Studio_ is an extension for Visual Studio 2019 that allows users of Tanzu Application Service ("TAS") to manage apps directly from within the IDE.
 
 Users of this extension are able to:
-* **Deploy apps** to Tanzu Application Service by right-clicking on a project in the Visual Studio Solution Explorer & selecting "Deploy".
+* **Deploy apps** to Tanzu Application Service by right-clicking on a project in the Visual Studio Solution Explorer & selecting "Push To Tanzu Application Service".
 * **View apps** running in any organizations and spaces the TAS user has access to.
 * **Stop, start, and delete apps** from the "Tanzu Application Service Explorer" tool window.
 * **Access recent app logs** by right-clicking on any app in the "Tanzu Application Service Explorer" tool window.
