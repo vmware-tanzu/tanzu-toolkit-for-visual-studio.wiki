@@ -15,20 +15,19 @@ Users of this extension are able to:
 _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli) to administer apps within Tanzu Application Service. The CF CLI comes bundled with this extension but will maintain a separate configuration environment so as not to interfere with any existing installations of the CF CLI that may exist. CF CLI operations may not work for especially outdated versions of TAS; for more information, see [this note on Cloud Controller API version support](#api-version-support).
 
 ## Disclaimer
-- _Tanzu Toolkit for Visual Studio_ is still under development; more features incoming!
-- Our team uses [this board in ZenHub](https://app.zenhub.com/workspaces/net-dev-x---visual-studio-extensions-604161e65a9f390012665e4d/board?repos=327998348) to track progress.
-- All versions of this extension are pre-releases and are not yet publicly supported.
+- _Tanzu Toolkit for Visual Studio_ is still under development; all versions of this extension are pre-releases and are not yet publicly supported. More features incoming!
 - _Tanzu Toolkit for Visual Studio_ doesn't currently support SSL validation when connecting to Tanzu Application Service; any logins performed through this extension are done without SSL validation.
 
 ## Install
 - To install this extension, you will need Visual Studio version 16.0 or higher.
 - You can find a pre-release under the `v0.0.2` tag in the ["Releases" section of this repository](https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/releases).
 - Download the `Tanzu.Toolkit.VisualStudio.vsix` file & double-click to prompt an installation into your Visual Studio instance.
+
+## Uninstall
 - To uninstall this extension from Visual Studio, visit the Visual Studio Extension Manager found under the `Extensions` menu.
 
 ## API Version Support
 - Our extension supports Cloud Controller API version 3.63.0 and greater. 
-- To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension: CF CLI v6 & CF CLI v7:
-  - If Tanzu Application Service is running CC API version 3 ... 
-    - ... above 3.85.0, this extension uses CF CLI v7.
-    - ... between 3.63.0 - 3.85.0, this VS extension uses CF CLI v6.
+- To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension: CF CLI v6 & CF CLI v7. If Tanzu Application Service is running CC API version 3 ... 
+  - ... above 3.85.0, this extension uses CF CLI v7.
+  - ... between 3.63.0 - 3.85.0, this VS extension uses CF CLI v6.
