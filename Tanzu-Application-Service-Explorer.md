@@ -7,5 +7,8 @@ To open the TAS Explorer, click the "Tanzu Application Service Explorer" in the 
 [[https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/blob/main/docs/images/open-tanzu-application-service-explorer-button-in-menu.png]]
 
 ## How do I use it?
-* Click the TAS icon to log into your TAS Environment.
+* Click the TAS icon to log into your TAS Environment (you can only view one instance at a time in this tool window).
 * Expand items in the hierarchy to view nested orgs / spaces / apps.
+* You can start, stop, delete apps and view app logs from this window by right clicking on an app!
+
+[[https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/blob/main/docs/images/tasexplorerss.png]]
