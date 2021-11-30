@@ -3,6 +3,7 @@ Tanzu-toolkit-for-visual-studio provides a convenient dialog for pushing your ap
 
 ## Where can I find it?
 This window can be accessed by right-clicking on a project in the Visual Studio Solution Explorer & selecting "Push To Tanzu Application Service".
+
 [[https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/blob/main/docs/images/deploylocation.png]]
 
 ## How do I use it?
