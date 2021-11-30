@@ -7,6 +7,8 @@ This window can be accessed by right-clicking on a project in the Visual Studio 
 [[https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/blob/main/docs/images/deploylocation.png]]
 
 ## How do I use it?
+[![App deployment using a manifest file](https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/blob/main/docs/images/manifest-deployment-demo-preview.png)](https://user-images.githubusercontent.com/22666145/144128093-8d1686c3-eac1-4bf1-baaa-8eb7c262f5d0.mp4)
+
 The most straightforward way to configure your app deployment is to provide the deployment dialog with an [App Manifest](https://docs.pivotal.io/application-service/2-12/devguide/deploy-apps/manifest-attributes.html). 
 
 Any app manifest (named "manifest.yaml" or "manifest.yml") that exists in the root directory of the project being pushed will be used preferentially. You can specify a particular app manifest file to use by clicking on the folder icon in the "App Manifest" selection field. 
