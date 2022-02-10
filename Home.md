@@ -4,13 +4,13 @@
 
 <br/>
 
-_Tanzu Toolkit for Visual Studio_ is an extension for Visual Studio 2019 that allows users of Tanzu Application Service ("TAS") to manage apps directly from within the IDE.
+_Tanzu Toolkit for Visual Studio_ is an extension for Visual Studio (2022 & 2019) that allows users of Tanzu Application Service ("TAS") to manage apps directly from within the IDE.
 
 Users of this extension are able to:
 * **Deploy apps** to Tanzu Application Service by right-clicking on a project in the Visual Studio Solution Explorer & selecting "Push To Tanzu Application Service".
 * **View apps** running in any organizations and spaces the TAS user has access to.
 * **Stop, start, and delete apps** from the "Tanzu Application Service Explorer" tool window.
-* **Access recent app logs** by right-clicking on any app in the "Tanzu Application Service Explorer" tool window.
+* **Stream app logs** by right-clicking on any app in the "Tanzu Application Service Explorer" tool window.
 
 ## How Does It Work?
 
@@ -30,6 +30,4 @@ _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.co
 
 ## API Version Support
 - As of November 2021, this extension supports Cloud Controller API version 3.63.0 and greater. 
-- To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension: CF CLI v6 & CF CLI v7. If Tanzu Application Service is running CC API version 3 ... 
-  - ... above 3.85.0, this extension uses CF CLI v7.
-  - ... between 3.63.0 - 3.85.0, this VS extension uses CF CLI v6.
+- To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension. CF CLI v7 will be used for api versions above 3.85.0, and CF CLI v6 will be used for api versions between 3.63.0 - 3.85.0.
