@@ -22,12 +22,12 @@ _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.co
 
 ## Install
 - To install this extension, you will need Visual Studio version 16.0 or higher.
-- You can find a pre-release under the `v0.0.3` tag in the ["Releases" section of this repository](https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/releases).
+- You can find a pre-release under the `v0.0.4` tag in the ["Releases" section of this repository](https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/releases).
 - Download the `Tanzu.Toolkit.VisualStudio.vsix` file & double-click to prompt an installation into your Visual Studio instance.
 
 ## Uninstall
 - To uninstall this extension from Visual Studio, visit the Visual Studio Extension Manager found under the `Extensions` menu.
 
 ## API Version Support
-- As of November 2021, this extension supports Cloud Controller API version 3.63.0 and greater. 
+- As of April 2022, this extension supports Cloud Controller API version 3.63.0 and greater. 
 - To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension. CF CLI v7 will be used for api versions above 3.85.0, and CF CLI v6 will be used for api versions between 3.63.0 - 3.85.0.
