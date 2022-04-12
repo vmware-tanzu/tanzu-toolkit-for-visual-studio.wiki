@@ -4,7 +4,7 @@ Want to be able to set breakpoints on an app that's running in TAS just like deb
 ## Where can I find it?
 Right-click on your project in the solution explorer & look for the "Remote Debug on Tanzu Application Service" button. 
 
-![image](https://user-images.githubusercontent.com/22666145/162986057-b4633b51-0c6b-47f8-b097-90b73f3b12d4.png)
+![image](https://user-images.githubusercontent.com/22666145/163011084-0e24efa3-3828-496a-823f-92910c85b492.png)
 
 ## How do I use it?
 Clicking the "Remote Debug on Tanzu Application Service" button will attempt to find an app running on TAS which -- by default -- has the same name as the project in the Solution Explorer. If no such app is found (among the list of apps visible to the TAS user who is logged in), a dialog window will prompt 2 options:
@@ -14,6 +14,13 @@ Clicking the "Remote Debug on Tanzu Application Service" button will attempt to 
 ![image](https://user-images.githubusercontent.com/22666145/162987548-472caf54-6550-4c01-953a-bf86708ecb9c.png)
 
 To push a new version of the selected project for remote debugging, you'll need to specify a target org & space for the new app, as well as the desired stack (OS) to run it on.
+
+## How do I stop a remote debugging session?
+To stop remote debugging while keeping the app running, use the "Detach All" button found under Visual Studio's "Debug" menu
+![image](https://user-images.githubusercontent.com/22666145/163010953-184ff466-a94a-4d1a-93f6-6a4cf329d2e8.png)
+
+Be warned! Using the rectangular stop button ![image](https://user-images.githubusercontent.com/22666145/163008629-51d09bd4-3eef-4ab4-81d5-d1be9eccef54.png) will stop the debugging process, but **it will also stop the running (app) process it's attached to**. If this happens, Tanzu Application Service should restart the app as soon as it recognizes the crash & you should only notice a few seconds-minutes of app downtime.
+
 
 ## What's going on behind the curtain?
 In this context, configuring an app for remote debugging means including these additional components with the final app binaries that get pushed to TAS: 
