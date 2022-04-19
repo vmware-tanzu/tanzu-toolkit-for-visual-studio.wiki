@@ -25,6 +25,7 @@ If you'd like to make ad hoc adjustments to specific values before deploying you
 * Buildpacks
 * Stack
 * Start command
+* Services
 
 Changing values under "More Options" will not make permanent adjustments to any given manifest file; these changed values will be used for the next app deployment & forgotten about afterward. If you'd instead like to save any changes made to values under "More Options", clicking "Save As Manifest File..." will allow you to either create a new manifest yaml file or overwrite an old one with the updated values.
 
