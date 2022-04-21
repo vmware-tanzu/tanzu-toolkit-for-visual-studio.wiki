@@ -1,1 +1,2 @@
 * Thanks to [VsixCommunity/Community.VisualStudio.Toolkit](https://github.com/VsixCommunity/Community.VisualStudio.Toolkit) contributors for inspiring this extension's ThemeService.cs
+* Thanks to LukeOwlclaw for providing an [example](https://github.com/LukeOwlclaw/RemoteDebugLauncher/blob/master/RemoteDebugCommand/RemoteDebugCommand.cs) of initiating remote debugging from Visual Studio! 
