@@ -9,6 +9,8 @@ Right-click on your project in the solution explorer & look for the "Remote Debu
 ## How do I use it?
 Visual learner? Here's a [demo video](https://user-images.githubusercontent.com/22666145/161144428-eb695444-39c1-4bb3-93c9-996f81919678.mp4) that shows a `net5.0` web app being debugged remotely on both linux and windows.
 
+[![Remote debugging dotnet app](https://user-images.githubusercontent.com/22666145/167456866-31661a30-a929-44f5-9711-49120fe3fbee.png)](https://user-images.githubusercontent.com/22666145/161144428-eb695444-39c1-4bb3-93c9-996f81919678.mp4)
+
 Clicking the "Remote Debug on Tanzu Application Service" button will attempt to find an app running on TAS which -- by default -- has the same name as the project in the Solution Explorer. If no such app is found (among the list of apps visible to the TAS user who is logged in), a dialog window will prompt you to select an existing app in TAS (that may be named differently than the selected project) to start remotely debugging. 
 If instead you'd prefer to push a new version of the selected project for remote debugging, click the 'Push New App to Debug' button to be shown [options](https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/wiki/App-Deployment-Window) for configuring that new app deployment. 
 
