@@ -4,7 +4,7 @@ The Tanzu Application Service Explorer provides a hierarchical view into your TA
 ## Where can I find it?
 To open the TAS Explorer, click the "Tanzu Application Service Explorer" in the "View" menu of Visual Studio.
 
-![image](https://user-images.githubusercontent.com/22666145/167454136-de588fd5-e264-49e4-a281-25c54a39e70b.png)
+![image](https://user-images.githubusercontent.com/22666145/167454599-a89df5b0-efd2-4663-8242-deda44e71eff.png)
 
 ## How do I use it?
 * Click the TAS icon to log into your TAS Environment (you can only view one instance at a time in this tool window).
