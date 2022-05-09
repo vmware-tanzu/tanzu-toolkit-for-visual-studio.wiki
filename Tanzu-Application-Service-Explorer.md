@@ -4,11 +4,11 @@ The Tanzu Application Service Explorer provides a hierarchical view into your TA
 ## Where can I find it?
 To open the TAS Explorer, click the "Tanzu Application Service Explorer" in the "View" menu of Visual Studio.
 
-[[https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/blob/main/docs/images/open-tanzu-application-service-explorer-button-in-menu.png]]
+![image](https://user-images.githubusercontent.com/22666145/167454136-de588fd5-e264-49e4-a281-25c54a39e70b.png)
 
 ## How do I use it?
 * Click the TAS icon to log into your TAS Environment (you can only view one instance at a time in this tool window).
 * Expand items in the hierarchy to view nested orgs / spaces / apps.
 * You can start, stop, delete apps and view app logs from this window by right clicking on an app!
 
-[[https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/blob/main/docs/images/tasexplorerss.png]]
+![image](https://user-images.githubusercontent.com/22666145/167454480-1ffdbd14-1b30-4dcc-93b6-10315c287914.png)
