@@ -30,7 +30,10 @@ To install this extension, you will need:
 Once you've downloaded `Tanzu.Toolkit.VisualStudio.vsix`, double-click it to prompt an installation into your instance of Visual Studio.
 
 ## Uninstall
-- To uninstall this extension from Visual Studio, visit the "Extension Manager" found under the `Extensions` menu.
+To uninstall this extension from Visual Studio, visit the "Extension Manager" found under the `Extensions` menu.
+![image](https://user-images.githubusercontent.com/22666145/168169965-14855a9f-2f8c-458e-ad24-d50f1d8f1b24.png)
+![image](https://user-images.githubusercontent.com/22666145/168169970-969cf089-2028-433c-82d5-55a67afb7fd0.png)
+
 
 ## API Version Support
 - As of April 2022, this extension supports Cloud Controller API version 3.63.0 and greater. 
