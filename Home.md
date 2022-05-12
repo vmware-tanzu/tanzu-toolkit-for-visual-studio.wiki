@@ -17,9 +17,20 @@ Users of this extension are able to:
 _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli) to administer apps within Tanzu Application Service. The CF CLI comes bundled with this extension but will maintain a separate configuration environment so as not to interfere with any existing installations of the CF CLI that may exist. CF CLI operations may not work for especially outdated versions of TAS; for more information, see [this note on Cloud Controller API version support](#api-version-support).
 
 ## Install
-- To install this extension, you will need Visual Studio version 16.0 or higher.
-- You can find a pre-release under the `v0.0.4` tag in the ["Releases" section of this repository](https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/releases).
-- Download the `Tanzu.Toolkit.VisualStudio.vsix` file & double-click to prompt an installation into your Visual Studio instance.
+- To install this extension, you will need:
+  - Visual Studio version 16.0 or higher
+  - `Tanzu.Toolkit.VisualStudio.vsix`, downloadable from any of these sources:
+    - The Visual Studio Marketplace:
+      - through the IDE by searching "Tanzu" in the "Manage Extensions" window
+      - through the website:
+        - [VS 2022](https://marketplace.visualstudio.com/items?itemName=TanzuNETExperience.TanzuToolkitForVisualStudio2022) 
+        - [VS 2019](https://marketplace.visualstudio.com/items?itemName=TanzuNETExperience.TanzuToolkitForVisualStudio2019)
+    - vsixgallery.com
+      - [VS 2022](https://www.vsixgallery.com/extension/TanzuToolkitForVisualStudio2022.ff7b6f3e-0410-4ff9-a40a-a719ee9da901)
+      - [VS 2019](https://www.vsixgallery.com/extension/TanzuToolkitForVisualStudio2019.ff7b6f3e-0410-4ff9-a40a-a719ee9da901)
+    - The ["Releases" section of this repository](https://github.com/vmware-tanzu/tanzu-toolkit-for-visual-studio/releases)
+
+Once you've downloaded the `Tanzu.Toolkit.VisualStudio.vsix` file, double-click it to prompt an installation into your Visual Studio instance.
 
 ## Uninstall
 - To uninstall this extension from Visual Studio, visit the Visual Studio Extension Manager found under the `Extensions` menu.
