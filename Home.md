@@ -17,9 +17,11 @@ Users of this extension are able to:
 _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli) to administer apps within Tanzu Application Service. The CF CLI comes bundled with this extension but will maintain a separate configuration environment so as not to interfere with any existing installations of the CF CLI that may exist. CF CLI operations may not work for especially outdated versions of TAS; for more information, see [this note on Cloud Controller API version support](#api-version-support).
 
 ## Install
-- To install this extension, you will need:
+To install this extension, you will need:
   - Visual Studio version 16.0 or higher
-  - `Tanzu.Toolkit.VisualStudio.vsix`, downloadable from any of these sources:
+  - The `Tanzu.Toolkit.VisualStudio.vsix` extension file
+
+`Tanzu.Toolkit.VisualStudio.vsix` is downloadable from any of these sources:
     - The Visual Studio Marketplace:
       - through the IDE by searching "Tanzu" in the "Manage Extensions" window
       - through the website:
