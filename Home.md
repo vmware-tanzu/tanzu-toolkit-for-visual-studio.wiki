@@ -45,3 +45,5 @@ To uninstall this extension from Visual Studio, visit the "Extension Manager" fo
 ## API Version Support
 - As of April 2022, this extension supports Cloud Controller API version 3.63.0 and greater. 
 - To maximize the range of supported CC API versions, 2 versions of the CF CLI are bundled with this extension. CF CLI v7 will be used for api versions above 3.85.0, and CF CLI v6 will be used for api versions between 3.63.0 - 3.85.0.
+
+[View the versioning and support policy for the cf cli](https://github.com/cloudfoundry/cli/wiki/Versioning-and-Support-Policy)
