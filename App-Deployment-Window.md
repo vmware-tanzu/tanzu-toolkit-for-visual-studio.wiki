@@ -6,7 +6,7 @@ Tanzu Toolkit for Visual Studio provides a convenient dialog for pushing your ap
 
 This window can be accessed by right-clicking on a project in the Visual Studio Solution Explorer & selecting "Push To Tanzu Platform".
 
-<img width="572" height="512" alt="image" src="https://github.com/user-attachments/assets/87eb5242-1ec7-4cf1-8989-5ee13a45272c" />
+<img alt="Open App Deployment Window" src="https://github.com/user-attachments/assets/87eb5242-1ec7-4cf1-8989-5ee13a45272c" />
 
 ## How do I use it?
 
@@ -22,7 +22,7 @@ While providing an app manifest is not a requirement, these three values must be
 2. Target organization
 3. Target space
 
-<img width="1002" height="432" alt="image" src="https://github.com/user-attachments/assets/0da38f43-5b1e-4a2a-bced-6feb66be5039" />
+<img alt="Basic app deployment options" src="https://github.com/user-attachments/assets/0da38f43-5b1e-4a2a-bced-6feb66be5039" />
 
 ### Customizing deployments
 
@@ -37,7 +37,7 @@ If you'd like to make adjustments to specific values before deploying your app, 
 > While values changed under "More Options" will be used for deployments initiated from this window, they will not be persisted to your manifest file.
 > Use the button "Save As Manifest File..." to create or overwrite a manifest file with the updated values.
 
-<img width="1021" height="672" alt="image" src="https://github.com/user-attachments/assets/e01c93f3-a90a-460a-ad07-f34825162520" />
+<img alt="Advanced app deployment options" src="https://github.com/user-attachments/assets/e01c93f3-a90a-460a-ad07-f34825162520" />
 
 ## What's happening behind the scenes?
 
