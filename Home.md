@@ -23,7 +23,7 @@ _Tanzu Toolkit for Visual Studio_ uses the [Cloud Foundry CLI](https://github.co
 
 To install this extension, you will need Visual Studio 2022. This extension can be downloaded within the IDE by searching "Tanzu" in the "Extension Manager" window
 
-<img width="1272" height="478" alt="image" src="https://github.com/user-attachments/assets/c9c60851-c4eb-4341-826e-3162f098ecb4" />
+<img alt="Install Tanzu Toolkit for Visual Studio with the Extension Manager" src="https://github.com/user-attachments/assets/c9c60851-c4eb-4341-826e-3162f098ecb4" />
 
 This extension can also be installed outside of the IDE by first downloading the appropriate `.vsix` file, then double-clicking it to prompt an installation into your instance of Visual Studio.
 
@@ -36,7 +36,7 @@ Alternatively, latest builds can be found on vsixgallery.com, though these may c
 
 To uninstall this extension from Visual Studio, visit the "Extension Manager" found under the `Extensions` menu.
 
-<img width="1272" height="475" alt="image" src="https://github.com/user-attachments/assets/1410ffad-ca1c-40b5-a1d7-dc31e304af26" />
+<img alt="Uninstall Tanzu Toolkit for Visual Studio with the Extension Manager" src="https://github.com/user-attachments/assets/1410ffad-ca1c-40b5-a1d7-dc31e304af26" />
 
 
 
