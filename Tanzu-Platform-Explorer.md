@@ -1,6 +1,6 @@
 ## What is it?
 
-The Tanzu Platform Explorer provides a hierarchical view into your TAS environment; view & manage all of the orgs / spaces / apps you have access to from this window!
+The Tanzu Platform Explorer provides a hierarchical view into your Tanzu Platform environment; view & manage all of the orgs / spaces / apps you have access to from this window!
 
 ## Where can I find it?
 
